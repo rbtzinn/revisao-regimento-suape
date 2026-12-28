@@ -3,6 +3,7 @@ import { getStructureStatus } from "@/app/lib/status";
 
 /**
  * Organograma SUAPE de 16/06/2026, na mesma hierarquia do PDF oficial.
+ * A DGP segue a estrutura revisada depois dessa data.
  *
  * Cada caixa aponta para a linha da planilha pelo nome da coluna B
  * ("Nome no organograma atual") dentro da aba da diretoria. Quando a
@@ -472,65 +473,62 @@ const ORG_CHART: OrgUnitSpec = {
               highlight: true,
               children: [
                 {
-                  id: "gpnp",
-                  name: "Gerência de Planejamento e Negócios Portuários",
-                  acronym: "GPNP",
-                },
-                {
-                  id: "gtmop",
-                  name: "Gerência de Tráfego Marítimo e Operações Portuárias",
-                  acronym: "GTMOP",
+                  id: "ato",
+                  name: "Assessoria Técnico-Operacional",
                   children: [
                     {
-                      id: "ceptm",
-                      name: "Coordenadoria Executiva de Programação e Tráfego Marítimo",
-                      acronym: "CEPTM",
+                      id: "ctmop",
+                      name: "Coordenadoria de Tráfego Marítimo e Operações Portuárias",
+                      acronym: "CTMOP",
+                      children: [
+                        {
+                          id: "ce-operacoes-portuarias",
+                          name: "Coordenadoria Executiva de Operações Portuárias",
+                        },
+                        {
+                          id: "ce-trafego-maritimo",
+                          name: "Coordenadoria Executiva de Tráfego Marítimo",
+                        },
+                      ],
                     },
                     {
-                      id: "ceop-operacoes",
-                      name: "Coordenadoria Executiva de Operações Portuárias",
-                      acronym: "CEOP",
+                      id: "cse",
+                      name: "Coordenadoria de Segurança e Emergência",
+                      acronym: "CSE",
+                    },
+                    {
+                      id: "cerc",
+                      name: "Coordenadoria Executiva de Relações Comerciais",
+                      acronym: "CERC",
                     },
                   ],
                 },
                 {
-                  id: "ccp-estruturacao",
-                  name: "Coordenadoria de Estruturação e Estratégia Contratual",
-                  acronym: "CCP",
-                },
-                {
-                  id: "aeep",
-                  name: "Assessoria Executiva de Estratégia Portuária",
-                  acronym: "AEEP",
+                  id: "aei",
+                  name: "Assessoria Estratégica e Institucional",
                   children: [
                     {
-                      id: "cerp",
-                      name: "Coordenadoria Executiva de Relacionamento Portuário",
-                      acronym: "CERP",
+                      id: "cpnp",
+                      name: "Coordenadoria de Planejamento e Negócios Portuários",
+                      acronym: "CPNP",
                     },
-                  ],
-                },
-                {
-                  id: "ccp-concessoes",
-                  name: "Coordenadoria de Concessões e Participações",
-                  acronym: "CCP",
-                  children: [
                     {
-                      id: "cecp",
-                      name: "Coordenadoria Executiva de Concessões e Participações",
-                      acronym: "CECP",
+                      id: "ceec",
+                      name: "Coordenadoria de Estruturação e Estratégia Contratual",
+                      acronym: "CEEC",
+                    },
+                    {
+                      id: "ccp",
+                      name: "Coordenadoria de Concessões e Participações",
+                      acronym: "CCP",
+                      children: [
+                        {
+                          id: "ce-concessoes",
+                          name: "Coordenadoria Executiva de Concessões",
+                        },
+                      ],
                     },
                   ],
-                },
-                {
-                  id: "ggap",
-                  name: "Gerência de Gestão Ambiental Portuária",
-                  acronym: "GGAP",
-                },
-                {
-                  id: "cse",
-                  name: "Coordenadoria de Segurança e Emergência",
-                  acronym: "CSE",
                 },
               ],
             },

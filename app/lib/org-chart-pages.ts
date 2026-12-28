@@ -5,6 +5,9 @@
  *
  * Gerado a partir do PDF oficial; se o organograma mudar, exporte as
  * páginas de novo e atualize as caixas.
+ *
+ * A página da DGP (pagina-05.svg) foi redesenhada com as letras e a marca do
+ * PDF para mostrar a estrutura revisada depois de 16/06/2026.
  */
 export type PdfBox = { nodeId: string; x: number; y: number; w: number; h: number };
 
@@ -130,17 +133,17 @@ export const PDF_PAGES: PdfPage[] = [
     height: 595.28,
     boxes: [
       { nodeId: "dgp", x: 262.85, y: 130.37, w: 324.09, h: 40.42 },
-      { nodeId: "aeep", x: 368.17, y: 249.4, w: 125.96, h: 39.89 },
-      { nodeId: "gpnp", x: 4.36, y: 302.87, w: 125.96, h: 39.89 },
-      { nodeId: "gtmop", x: 135.75, y: 302.87, w: 125.96, h: 39.89 },
-      { nodeId: "ccp-estruturacao", x: 267.14, y: 303.27, w: 125.96, h: 39.89 },
-      { nodeId: "ccp-concessoes", x: 499.48, y: 303.27, w: 125.96, h: 39.89 },
-      { nodeId: "cse", x: 711.57, y: 303.27, w: 125.96, h: 39.89 },
-      { nodeId: "ggap", x: 623.37, y: 377.94, w: 125.96, h: 39.89 },
-      { nodeId: "ceptm", x: 67.72, y: 427.57, w: 125.96, h: 39.89 },
-      { nodeId: "ceop-operacoes", x: 200.4, y: 427.57, w: 125.96, h: 39.89 },
-      { nodeId: "cerp", x: 367.76, y: 427.57, w: 125.96, h: 39.89 },
-      { nodeId: "cecp", x: 499.48, y: 427.57, w: 125.96, h: 39.89 },
+      { nodeId: "ato", x: 154.92, y: 232, w: 125.96, h: 39.89 },
+      { nodeId: "aei", x: 568.92, y: 232, w: 125.96, h: 39.89 },
+      { nodeId: "ctmop", x: 16.92, y: 322, w: 125.96, h: 39.89 },
+      { nodeId: "cse", x: 154.92, y: 322, w: 125.96, h: 39.89 },
+      { nodeId: "cerc", x: 292.92, y: 322, w: 125.96, h: 39.89 },
+      { nodeId: "cpnp", x: 430.92, y: 322, w: 125.96, h: 39.89 },
+      { nodeId: "ceec", x: 568.92, y: 322, w: 125.96, h: 39.89 },
+      { nodeId: "ccp", x: 706.92, y: 322, w: 125.96, h: 39.89 },
+      { nodeId: "ce-operacoes-portuarias", x: 36.92, y: 392, w: 125.96, h: 39.89 },
+      { nodeId: "ce-trafego-maritimo", x: 36.92, y: 444, w: 125.96, h: 39.89 },
+      { nodeId: "ce-concessoes", x: 706.92, y: 392, w: 125.96, h: 39.89 },
     ],
   },
   {
